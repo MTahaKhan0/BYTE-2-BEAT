@@ -1,7 +1,3 @@
-Here is the updated `README.md`. It incorporates your **Robust Training** (Noise Injection), **Fine-Tuning strategy**, **improved AUC scores** (0.92+), and the **calibrated risk thresholds**.
-
----
-
 # Cardio-AI: Interpretable Early Detection of Myocardial Infarction via 1D-ResNet
 
 > *A "First Principles" approach to Computational Cardiology.*
